@@ -3479,7 +3479,7 @@ export default function Home() {
       { title: "Original EZ Reader", url: "https://originalezreader.ink" },
       { title: "Classic EZ Reader", url: "https://classicezreader.com" },
       { title: "EZ Story", url: "https://ezstory.xyz" },
-      { title: "NeuroText", url: "https://neurotext.ink" },
+      { title: "NeuroText", url: "https://neurotext.uk" },
       { title: "Text Surgeon Plus", url: "https://textsurgeonplus.xyz/" },
       { title: "Rewrite Plus", url: "https://rewriteplus.xyz" },
       { title: "GPTByPass", url: "https://gptbypass.ink" },
