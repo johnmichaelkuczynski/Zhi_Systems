@@ -3015,7 +3015,7 @@ Unlike cloud photo apps that upload your library, compress your originals, and l
   ],
 };
 
-appDescriptions["SOXL Options Pro"] = {
+appDescriptions["SOXL Pro"] = {
   emoji: "📈",
   tagline:
     "Quantitative Analysis, Probability Engine, and AI Strategy Builder for SOXL (3x Semiconductor ETF)",
@@ -3531,16 +3531,14 @@ export default function Home() {
       { title: "Podcast Creator", url: "https://ezpodcast.ink" },
     ],
     "💹 Finance": [
-      { title: "Forex Edge", url: "https://usdhkd.ink", videoUrl: "https://www.youtube.com/watch?v=By7pTjl5HZA" },
-      { title: "SOXL Options Pro", url: "https://soxlpro.xyz", videoUrl: "https://www.youtube.com/watch?v=1dqJiPIt9Lc" },
-      { title: "SOXL Options Edge", url: "https://soxledge.xyz", videoUrl: "https://www.youtube.com/watch?v=RJvzrX2X_F4" }
+      { title: "SOXL Pro", url: "https://soxlpro.xyz", videoUrl: "https://www.youtube.com/watch?v=1dqJiPIt9Lc" }
     ]
   };
 
   const categoryAssignments: Record<string, string[]> = {
     "🎬 Audio-Visual": ["Audio Transcriber Plus", "Frame Shot", "Graphic Novel Creator", "Multiple Video Viewer", "Noir Comic Generator", "OCR Pro", "Podcast Creator"],
     "🎓 Education & Learning": ["College AI Match", "EZ Homework", "EZGrader", "Test Me", "Texas Bar Prep"],
-    "💹 Finance": ["Forex Edge", "SOXL Options Edge", "SOXL Options Pro"],
+    "💹 Finance": ["SOXL Pro"],
     "🔬 Interactive Research": ["Freud GPT", "Genius 101"],
     "🔎 OSINT": ["Basic OSINT", "OSINT Lister"],
     "🧠 Psychology": ["Career Finder", "FrameWise", "Mind Probe", "Mind Profiler", "Photo Psychoanalysis", "Psychology Pro"],

@@ -16,8 +16,6 @@ export const apps = {
   ocr: app("ocr", "OCR Pro", "https://ocrman.shop", "Extracts text from scanned PDFs, images, and Word documents for document-review professionals."),
   treatise: app("neurotext", "Neuro Text", "https://neurotext.uk/", "Supports serious writing, analysis, and document transformation for academics, legal professionals, and researchers."),
   audio: app("audio", "Audio Transcriber Plus", "https://audiotranscriber.ink", "Transcribes audio recordings into text for review and analysis."),
-  soxl: app("soxl", "SOXL Options Edge", "https://soxledge.xyz", "Provides SOXL options analysis and decision support for options traders."),
-  forex: app("forex", "Forex Edge", "https://usdhkd.ink", "Models exchange-rate distributions and backtests forecasts for quantitative researchers and currency analysts."),
   model: app("model", "Model Transformer", "https://modeltransformer.ink", "Generates equivalent formulations of formal models for researchers and analysts."),
   llm: app("llm", "LLM Plus", "https://llmplus.ink", "Routes conversations across multiple AI models while preserving project memory for long-running intellectual work."),
   text: app("text", "Text Surgeon Plus", "https://textsurgeonplus.xyz/", "Edits and rewrites text for writers and professionals preparing documents."),
@@ -53,7 +51,7 @@ export function coursesFor(organization: Organization) {
 export const resumes: Record<Organization, { summary: string; projects: ResumeProject[] }> = {
   general: {
     summary: "Using AI-driven development, I design and ship production tools quickly to help firms put AI to practical use.",
-    projects: [apps.verifier, apps.soxl, apps.text, apps.llm],
+    projects: [apps.verifier, apps.text, apps.llm],
   },
   law: {
     summary: "Using AI-driven development, I rapidly build tools for document verification, text extraction, transcription, and analytical review—not substitutes for legal judgment.",
@@ -61,7 +59,7 @@ export const resumes: Record<Organization, { summary: string; projects: ResumePr
   },
   finance: {
     summary: "Using AI-driven development, I rapidly build analytical systems for options, currency forecasting, and formal models—not guarantees of trading performance.",
-    projects: [apps.soxl, apps.forex, apps.model],
+    projects: [apps.model],
   },
   operations: {
     summary: "Using AI-driven development, I rapidly build practical systems for persistent AI collaboration, document verification, writing, and tracking follow-through.",
