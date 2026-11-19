@@ -3531,6 +3531,7 @@ export default function Home() {
       { title: "Podcast Creator", url: "https://ezpodcast.ink" },
     ],
     "💹 Finance": [
+      { title: "Mean Reversion Finder", url: "https://meanreversion.xyz" },
       { title: "SOXL Pro", url: "https://soxlpro.xyz", videoUrl: "https://www.youtube.com/watch?v=1dqJiPIt9Lc" }
     ]
   };
@@ -3538,7 +3539,7 @@ export default function Home() {
   const categoryAssignments: Record<string, string[]> = {
     "🎬 Audio-Visual": ["Audio Transcriber Plus", "Frame Shot", "Graphic Novel Creator", "Multiple Video Viewer", "Noir Comic Generator", "OCR Pro", "Podcast Creator"],
     "🎓 Education & Learning": ["College AI Match", "EZ Homework", "EZGrader", "Test Me", "Texas Bar Prep"],
-    "💹 Finance": ["SOXL Pro"],
+    "💹 Finance": ["Mean Reversion Finder", "SOXL Pro"],
     "🔬 Interactive Research": ["Freud GPT", "Genius 101"],
     "🔎 OSINT": ["Basic OSINT", "OSINT Lister"],
     "🧠 Psychology": ["Career Finder", "FrameWise", "Mind Probe", "Mind Profiler", "Photo Psychoanalysis", "Psychology Pro"],
