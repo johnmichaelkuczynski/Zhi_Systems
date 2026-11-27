@@ -3525,7 +3525,7 @@ export default function Home() {
       { title: "Frame Shot", url: "https://frameshot.xyz" },
       { title: "Graphic Novel Creator", url: "https://graphicnovelcreator.ink" },
       { title: "OCR Pro", url: "https://ocrman.shop" },
-      { title: "Photo Psychoanalysis", url: "https://photopsychoanalysis.xyz" },
+      { title: "Photo Psychoanalysis", url: "https://photopsychoanalysis.ink" },
       { title: "Multiple Video Viewer", url: "https://multivideo.ink" },
       { title: "Audio Transcriber Plus", url: "https://audiotranscriber.ink" },
       { title: "Podcast Creator", url: "https://ezpodcast.ink" },
