@@ -144,6 +144,7 @@ Ethics (Level 3)|https://ethics101.ink|Goodness and moral truth in four units
 Philosophy (Level 3)|https://philosophy101.xyz|Reasoning, mind, reality, God, and the good
 `),
   ...courses("nanocertifications", `
+Stock Market Analysis Part 1|https://stockanalysis1.xyz|First part of an AI-powered course on stock market analysis
 AI Math (Level 1)|https://aimath1.xyz|Self-paced introduction to mathematics behind modern AI
 Psychoanalysis|https://nanofreud.xyz|Psychoanalytic theory, history, technique, and evidence
 Intelligence Booster|https://iqbooster.xyz|Reasoning skills and aptitude-test practice

@@ -458,6 +458,7 @@ The hard part of cloud architecture is not only choosing a service. It is connec
 };
 
 const courses: Course[] = [
+  { title: "Stock Market Analysis Part 1", url: "https://stockanalysis1.xyz" },
   { title: "AI Math (Level 1)", url: "https://aimath1.xyz" },
   { title: "Psychoanalysis", url: "https://nanofreud.xyz" },
   { title: "Intelligence Booster", url: "https://iqbooster.xyz" },
