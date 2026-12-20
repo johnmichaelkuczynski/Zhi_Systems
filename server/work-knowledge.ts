@@ -223,7 +223,7 @@ PLATONISM|https://platonism.ink
 SEMANTICS|https://semantics.ink
 SYMBOLIC LOGIC|https://symboliclogic.ink
 THE INCOMPLETENESS OF DEDUCTIVE LOGIC|https://incompletenessofdeduction.xyz
-THEORETICAL KNOWLEDGE & INDUCTIVE INFERENCE|https://theoreticalknowledge.xyz
+THEORETICAL KNOWLEDGE & INDUCTIVE INFERENCE|https://theoreticalknowledge.ink
 WHY WAS SOCRATES EXECUTED?|https://socrates.ink
 ANARCHISM AND OTHER ESSAYS|https://anarchismandotheressays.xyz
 ART OF WAR|https://suntzu.ink

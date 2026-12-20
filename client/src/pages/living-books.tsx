@@ -18,7 +18,7 @@ const livingBooksByKuczynski = [
   { title: "SEMANTICS", url: "https://semantics.ink" },
   { title: "SYMBOLIC LOGIC", url: "https://symboliclogic.ink" },
   { title: "THE INCOMPLETENESS OF DEDUCTIVE LOGIC", url: "https://incompletenessofdeduction.xyz" },
-  { title: "THEORETICAL KNOWLEDGE & INDUCTIVE INFERENCE", url: "https://theoreticalknowledge.xyz" },
+  { title: "THEORETICAL KNOWLEDGE & INDUCTIVE INFERENCE", url: "https://theoreticalknowledge.ink" },
   { title: "WHY WAS SOCRATES EXECUTED?", url: "https://socrates.ink" }
 ];
 
