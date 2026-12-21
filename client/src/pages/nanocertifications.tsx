@@ -13,43 +13,6 @@ interface Course {
 }
 
 const courseDescriptions: Record<string, CourseDescription> = {
-  "Stock Market Analysis Part 1": {
-    emoji: "📈",
-    tagline:
-      "The stock rose 5%. Why did the call lose money? A one-day interactive course on options pricing and volatility.",
-    sections: [
-      {
-        emoji: "🔎",
-        title: "What did the market already price in?",
-        body: `An investor buys a call before earnings. The company delivers, the shares jump, and the call is worth less than it was yesterday.
-
-Before earnings, buyers paid a premium for the possibility of a big move. Once the news came out, a drop in implied volatility could have cost the call more than the rising stock added to it. What figures would you need from before and after the announcement to confirm that explanation?`,
-      },
-      {
-        emoji: "📊",
-        title: "Inside the course",
-        body: `**Session 1: Pricing and the Greeks.** Separate the effects of changes in the share price, implied volatility and time remaining until expiration.
-
-**Session 2: Implied vs. realized volatility.** Compare the volatility implied by the option premium with how much the stock actually moved over the same period.
-
-**Final challenge.** Analyze a fresh trade, defend your explanation and review the feedback. Two short reasoning primers help you distinguish what the evidence establishes from what it merely suggests.`,
-      },
-      {
-        emoji: "🎓",
-        title: "Practice and feedback",
-        body: `Choose a short, medium or long lecture. Ask the AI tutor about the passage you’re reading, then try new scenarios and get individual feedback. Two homework sets, a course test and a cumulative final give you practice applying what you’ve learned. The progress view highlights topics to revisit.`,
-      },
-      {
-        emoji: "📖",
-        title: "Who it’s for and how to start",
-        body: `Designed for self-directed investors who know how to buy shares and are new to options, as well as finance students and investment clubs.
-
-Browse the course, download readings and try **5 AI interactions without an account**. Sign in for **10 more**. A subscription provides continued access to the interactive tools. The reader remains available for independent study.
-
-**For education only.** The examples illustrate options pricing and do not offer trading recommendations or promise investment returns.`,
-      },
-    ],
-  },
   "Intelligence Booster": {
     emoji: "🔎",
     tagline:
@@ -495,7 +458,6 @@ The hard part of cloud architecture is not only choosing a service. It is connec
 };
 
 const courses: Course[] = [
-  { title: "Stock Market Analysis Part 1", url: "https://stockanalysis1.xyz" },
   { title: "AI Math (Level 1)", url: "https://aimath1.xyz" },
   { title: "Psychoanalysis", url: "https://nanofreud.xyz" },
   { title: "Intelligence Booster", url: "https://iqbooster.xyz" },

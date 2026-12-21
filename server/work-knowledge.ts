@@ -116,6 +116,7 @@ Originality Meter (earlier URL)|https://originalitymeter.com|An older /main-page
     evidence: "Older site /main-page catalog and Details; live fetch attempted October 2026, with availability and evidence gaps noted",
   })),
   ...courses("courses", `
+Stock Market Analysis Part 1|https://stockanalysiscourse.com|One-day interactive course on options pricing, the Greeks, and implied versus realized volatility. Investors, finance students, and investment clubs explore why a call can lose value even when the stock rises. Includes an AI tutor, practice cases, two homework sets, a course test, and a cumulative final. Readers can download readings and try 5 AI interactions anonymously and 10 more after signing in. Continued interactive access requires a subscription. For education only, not trading advice.
 Geometry|https://basicgeometry.ink|Four-week course in geometric intuition and proof
 Calculus|https://calculus101.ink|Four-week course exploring mathematical change
 Trigonometry|https://trigonometry.ink|Right triangles, waves, identities, and rotations
@@ -144,7 +145,6 @@ Ethics (Level 3)|https://ethics101.ink|Goodness and moral truth in four units
 Philosophy (Level 3)|https://philosophy101.xyz|Reasoning, mind, reality, God, and the good
 `),
   ...courses("nanocertifications", `
-Stock Market Analysis Part 1|https://stockanalysis1.xyz|One-day interactive course on options pricing, the Greeks, and implied versus realized volatility. Investors, finance students, and investment clubs explore why a call can lose value even when the stock rises. Includes an AI tutor, practice cases, two homework sets, a course test, and a cumulative final. Readers can download readings and try 5 AI interactions anonymously and 10 more after signing in. Continued interactive access requires a subscription. For education only, not trading advice.
 AI Math (Level 1)|https://aimath1.xyz|Self-paced introduction to mathematics behind modern AI
 Psychoanalysis|https://nanofreud.xyz|Psychoanalytic theory, history, technique, and evidence
 Intelligence Booster|https://iqbooster.xyz|Reasoning skills and aptitude-test practice
