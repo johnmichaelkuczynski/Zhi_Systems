@@ -18,7 +18,7 @@ interface Course {
 }
 
 export const courseDescriptions: Record<string, CourseDescription> = {
-  "Stock Market Analysis Part 1": {
+  "Stock Market Analysis": {
     emoji: "📈",
     tagline:
       "The stock rose 5%. Why did the call lose money? A one-day interactive course on options pricing and volatility.",
@@ -1207,7 +1207,7 @@ function renderSectionBody(body: string) {
 
 export default function Courses() {
   const courses: Course[] = [
-    { title: "Stock Market Analysis Part 1", url: "https://stockanalysiscourse.com" },
+    { title: "Stock Market Analysis", url: "https://stockanalysiscourse.com" },
     { title: "Geometry", url: "https://basicgeometry.ink" },
     { title: "Calculus", url: "https://calculus101.ink" },
     { title: "Trigonometry", url: "https://trigonometry.ink" },
