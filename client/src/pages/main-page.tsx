@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ezTextToAudio } from "../lib/ez-text-to-audio";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import CopyButton from "@/components/CopyButton";
 
@@ -15,6 +16,7 @@ interface AppDescription {
 }
 
 const appDescriptions: Record<string, AppDescription> = {
+  "EZ Text to Audio": ezTextToAudio,
   "Rewrite Plus": {
     emoji: "✍️",
     tagline: "The Text Transformation Workshop — Any Author's Voice, Any Reading Level, Any Length",

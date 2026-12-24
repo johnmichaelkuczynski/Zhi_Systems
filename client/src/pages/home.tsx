@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ezTextToAudio } from "../lib/ez-text-to-audio";
 import { ChevronDown, ChevronRight } from "lucide-react";
 
 interface App {
@@ -14,6 +15,7 @@ interface AppDescription {
 }
 
 const appDescriptions: Record<string, AppDescription> = {
+  "EZ Text to Audio": ezTextToAudio,
   "Screen Play Writer": {
     emoji: "🎬",
     tagline: "From an idea or an existing document to a screenplay you can shape.",
