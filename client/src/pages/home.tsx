@@ -3528,6 +3528,7 @@ export default function Home() {
       { title: "Photo Psychoanalysis", url: "https://photopsychoanalysis.ink" },
       { title: "Multiple Video Viewer", url: "https://multivideo.ink" },
       { title: "Audio Transcriber Plus", url: "https://audiotranscriber.ink" },
+      { title: "EZ Text to Audio", url: "https://eztexttoaudio.xyz/" },
       { title: "Podcast Creator", url: "https://ezpodcast.ink" },
     ],
     "💹 Finance": [
@@ -3537,7 +3538,7 @@ export default function Home() {
   };
 
   const categoryAssignments: Record<string, string[]> = {
-    "🎬 Audio-Visual": ["Audio Transcriber Plus", "Frame Shot", "Graphic Novel Creator", "Multiple Video Viewer", "Noir Comic Generator", "OCR Pro", "Podcast Creator"],
+    "🎬 Audio-Visual": ["Audio Transcriber Plus", "EZ Text to Audio", "Frame Shot", "Graphic Novel Creator", "Multiple Video Viewer", "Noir Comic Generator", "OCR Pro", "Podcast Creator"],
     "🎓 Education & Learning": ["College AI Match", "EZ Homework", "EZGrader", "Test Me", "Texas Bar Prep"],
     "💹 Finance": ["Mean Reversion Finder", "SOXL Pro"],
     "🔬 Interactive Research": ["Freud GPT", "Genius 101"],

@@ -68,6 +68,7 @@ OCR Pro|https://ocrman.shop|Extracts text from scanned PDFs, images, and Word do
 Photo Psychoanalysis|https://photopsychoanalysis.ink|Offers AI-generated psychological interpretations of photographs. It is for exploratory image analysis, not established clinical assessment or reliable diagnosis of a person from an image.
 Multiple Video Viewer|https://multivideo.ink|A browser-based media viewer with side-by-side video comparison, screenshots, and local AI organization and similarity tools. Photographers, videographers, archivists, and researchers can review local media without the described cloud-upload workflow.
 Audio Transcriber Plus|https://audiotranscriber.ink|Converts uploaded MP3, WAV, M4A, and OGG recordings into readable, copy-ready transcripts. Journalists, podcasters, researchers, and professionals can turn interviews and voice notes into text for review.
+EZ Text to Audio|https://eztexttoaudio.xyz/|Converts long pieces of writing into spoken audio. The output is an MP3 file.
 Podcast Creator|https://ezpodcast.ink|Creates podcast material from supplied text through AI-assisted scripting and audio workflows. Authors, educators, and content creators can adapt written ideas into listening material.
 SOXL Pro|https://soxlpro.xyz|An options-analysis platform for SOXL with historical charts, distribution-oriented analysis, and period backtesting. Options traders and quantitative researchers can inspect patterns and benchmark-conditioned forecasts rather than treating outputs as guaranteed trades.
 `);

@@ -2627,6 +2627,7 @@ export default function MainPage() {
     ],
     "🎧 Audio & Interactive Media": [
       { title: "Audio Transcriber", url: "https://audiotranscriber.ink" },
+      { title: "EZ Text to Audio", url: "https://eztexttoaudio.xyz/" },
       { title: "Podcast Creator", url: "https://ezpodcast.ink" }
     ],
     "⚙️ Utility & Conversion": [
