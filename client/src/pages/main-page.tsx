@@ -2586,6 +2586,7 @@ appDescriptions["Model Builder"] = appDescriptions["Treatise Pro"];
 export default function MainPage() {
   const appCategories: Record<string, App[]> = {
     "📝 Writing & Books": [
+      { title: "Super Living Book Creator", url: "https://superlivingbook.com" },
       { title: "Living Book Creator", url: "https://livingbookcreator.xyz" },
       { title: "Living Book Maker", url: "https://livingbookmaker.ink" },
       { title: "Book Builder", url: "https://bookbuilder.ink" },

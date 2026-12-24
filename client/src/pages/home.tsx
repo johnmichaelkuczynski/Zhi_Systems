@@ -3470,6 +3470,7 @@ export default function Home() {
   const appCatalog: Record<string, App[]> = {
     "📝 Writing & Books": [
       { title: "Screen Play Writer", url: "https://screenplaywriter.xyz" },
+      { title: "Super Living Book Creator", url: "https://superlivingbook.com" },
       { title: "Living Book Creator", url: "https://livingbookcreator.xyz/" },
       {
         title: "Analytic Philosophy Living Book",
@@ -3549,7 +3550,7 @@ export default function Home() {
     "📖 Reading": ["Classic EZ Reader", "EZ Reader", "Original EZ Reader"],
     "🌐 Reference": ["AI Architect Showroom", "JM Kuczynski", "Neoclassical Piano", "Paradoxes"],
     "🛠 Utility": ["Forensic Document Verifier", "LLM Plus", "Model Transformer", "Smart Goal Tracker"],
-    "📝 Writing": ["Analytic Philosophy Living Book", "Book Builder", "EZ Story", "Genius Dictation", "GPTByPass", "Intelligence Meter", "Living Book Creator", "NeuroText", "Originality Meter", "Rewrite Plus", "Screen Play Writer", "Text Surgeon Plus"],
+    "📝 Writing": ["Analytic Philosophy Living Book", "Book Builder", "EZ Story", "Genius Dictation", "GPTByPass", "Intelligence Meter", "Living Book Creator", "NeuroText", "Originality Meter", "Rewrite Plus", "Screen Play Writer", "Super Living Book Creator", "Text Surgeon Plus"],
   };
   const appsByTitle = new Map(Object.values(appCatalog).flat().map(app => [app.title, app]));
   const appCategories: Record<string, App[]> = Object.fromEntries(
